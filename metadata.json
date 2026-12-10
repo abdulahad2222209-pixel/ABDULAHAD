@@ -1,0 +1,6 @@
+{
+  "name": "StyleSync",
+  "description": "Your AI personal styling assistant. Organize your wardrobe, discover wearable outfit combinations, and save curated looks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
